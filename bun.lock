@@ -6,7 +6,7 @@
       "name": "@sudobility/svgr_lib",
       "devDependencies": {
         "@eslint/js": "~10.0.1",
-        "@sudobility/svgr_client": "^1.0.74",
+        "@sudobility/svgr_client": "^1.0.75",
         "@sudobility/svgr_types": "^1.0.45",
         "@sudobility/types": "^1.11.3",
         "@tanstack/react-query": "~5.104.5",
@@ -24,7 +24,7 @@
         "vitest": "~4.1.12",
       },
       "peerDependencies": {
-        "@sudobility/svgr_client": "^1.0.74",
+        "@sudobility/svgr_client": "^1.0.75",
         "@sudobility/svgr_types": "^1.0.45",
         "@sudobility/types": "^1.11.3",
         "@tanstack/react-query": ">=5.0.0",
@@ -149,7 +149,7 @@
 
     "@standard-schema/spec": ["@standard-schema/spec@1.1.0", "", {}, "sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w=="],
 
-    "@sudobility/svgr_client": ["@sudobility/svgr_client@1.0.74", "https://npm.pkg.github.com/download/@sudobility/svgr_client/1.0.74/47fa7a7abb6bab0561b0b008d22b6de109fb5dc3", { "peerDependencies": { "@sudobility/svgr_types": "^1.0.45", "@sudobility/types": "^1.11.3", "@tanstack/react-query": "^5.0.0", "react": "^18.0.0 || ^19.0.0" } }, "sha512-3474d+i+uMEyzt6eH1AMMWDx9MHGQCFkuUI1BZUPevZKAVowcrOIyIMMlybUlF0PxBB7jrNP5A8heYRnQ/odSQ=="],
+    "@sudobility/svgr_client": ["@sudobility/svgr_client@1.0.75", "https://npm.pkg.github.com/download/@sudobility/svgr_client/1.0.75/74d4950f89f89633cea5a8a96051ab2245b49fa2", { "peerDependencies": { "@sudobility/svgr_types": "^1.0.45", "@sudobility/types": "^1.11.3", "@tanstack/react-query": "^5.0.0", "react": "^18.0.0 || ^19.0.0" } }, "sha512-IWA/M2VyhApGj5b+Nh1cbt9xEjzc4a02PoWCkaY7Sl4BVBFPMuHoRT5nhrDMShpfvDmljsqqN/8R7DZjY3+G6A=="],
 
     "@sudobility/svgr_types": ["@sudobility/svgr_types@1.0.45", "https://npm.pkg.github.com/download/@sudobility/svgr_types/1.0.45/4aeb66dd757fd94f57c39802054e2f50df972ff4", { "peerDependencies": { "@sudobility/types": "^1.11.3" } }, "sha512-12pvfSqSGbOw1jSk/54rw7BVgFsRIZzWDmgilzlT7K6F4egjCXpusIje9yGNR9bkWN3OG0Z2cmGSDJfI9n0EeA=="],
 
